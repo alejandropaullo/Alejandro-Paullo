@@ -1,0 +1,6 @@
+{
+  "name": "EducaTIC: Aprende, Conecta e Innova",
+  "description": "Plataforma digital educativa e interactiva enfocada en las Tecnologías de la Información y Comunicación (TIC) con recursos multimedia, aula virtual, videoconferencia, herramientas en la nube y evaluaciones automáticas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
